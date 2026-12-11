@@ -20,7 +20,7 @@
     },
     {
       "title": "Reference and motion",
-      "text": "Freshcut split hero, editorial columns, four-card shop adapted to verified services, quote parallax, service cube2000ms autoplay/500ms transition, three cards adapted to two barbers and location, single sourced testimonial, contact tiles and footer. Exact pointer inertia unknown; bounded tilt documented as approximation. Reduced motion uses manual static gallery. Pause, focus and offscreen stop automatic presentation."
+      "text": "Freshcut split hero, editorial columns, four-card shop adapted to verified services, quote parallax, service cube2000ms autoplay/500ms transition, three cards adapted to two barbers and location, single sourced testimonial, contact tiles and footer. Exact pointer inertia unknown; bounded tilt documented as approximation. Temporal sampling corrected upward hero scroll direction; manual and automatic gallery states checked separately. Reduced motion uses manual static gallery. Pause, focus and offscreen stop automatic presentation."
     },
     {
       "title": "Checks and limitations",

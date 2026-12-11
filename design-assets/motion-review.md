@@ -9,3 +9,5 @@
 | Skip link focus state | focus-visible only | Do not expose skip link during pointer interaction |
 
 Verdict: core observed motion implemented, unknown mouse inertia remains approximate. No WebGL scene added; source CSS cube retained. Transform-only updates are rAF batched; cleanup on unmount. Marketing500ms transition retains source, not a functional modal delay. Swiper keyboard movement not enabled; arrow controls and reduced alternative verified.
+
+Temporal comparison found scroll direction inverted: corrected hero translation upward at approximately0.27px/CSSscrollpx from sampled reference document position; initial vertical position shifted48px upward. Gallery samples must move pointer outside to avoid intentional hover pause. See local motion-samples.json and recordings.
