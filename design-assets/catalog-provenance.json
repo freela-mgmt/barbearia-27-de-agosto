@@ -1,0 +1,262 @@
+{
+  "source": "catalog/segments/segment-recipes.json",
+  "sha256": "87ce4a09b296d8c03140c4d15ea7f285501f204c9ced26d32e41e84ab56d69bd",
+  "segment": "barbearia",
+  "version": {
+    "id": "v2",
+    "name": "Agenda sem atrito",
+    "strategy": "conversion",
+    "objective": "Reduzir d\u00favidas pr\u00e1ticas e encurtar o caminho at\u00e9 a a\u00e7\u00e3o principal.",
+    "suggested_when": "O visitante precisa escolher uma oferta e entrar em contato rapidamente, com pouca informa\u00e7\u00e3o dispersa.",
+    "main_cta": {
+      "label": "Agendar hor\u00e1rio",
+      "target": "Vincular a um destino confirmado de agendamento, pedido, cat\u00e1logo ou contato; nunca inventar uma URL."
+    },
+    "sections": [
+      {
+        "id": "hero",
+        "type": "hero",
+        "title": "Hero / abertura",
+        "requirement": "required",
+        "display_condition": "Manter a fun\u00e7\u00e3o da se\u00e7\u00e3o; usar conte\u00fado factual dispon\u00edvel e registrar lacunas.",
+        "purpose": "Criar hero de duas \u00e1reas para barbearia: \u00e0 esquerda, oferta clara de cortes, barba e acabamento, informa\u00e7\u00e3o pr\u00e1tica essencial e CTA \u201cAgendar hor\u00e1rio\u201d; \u00e0 direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir v\u00eddeo ou rolar a p\u00e1gina.",
+        "layout": "split-hero-direct-action",
+        "content_requirements": [
+          "proposta central confirmada",
+          "CTA com destino real",
+          "m\u00eddia adequada ao enquadramento e com origem/licen\u00e7a registrada"
+        ],
+        "composition_prompt": "Criar hero de duas \u00e1reas para barbearia: \u00e0 esquerda, oferta clara de cortes, barba e acabamento, informa\u00e7\u00e3o pr\u00e1tica essencial e CTA \u201cAgendar hor\u00e1rio\u201d; \u00e0 direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir v\u00eddeo ou rolar a p\u00e1gina.",
+        "motion": {
+          "pattern": "button-press",
+          "purpose": "Aplicar feedback de press\u00e3o nos bot\u00f5es (scale .",
+          "prompt": "Aplicar feedback de press\u00e3o nos bot\u00f5es (scale .97 em 100ms, retorno em 160ms), somente para intera\u00e7\u00e3o por ponteiro/toque; texto e navega\u00e7\u00e3o surgem sem atraso.",
+          "tools": [
+            "CSS / HTML nativo"
+          ],
+          "parameters": {
+            "duration_ms": 160,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+          "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o.",
+        "implementation_prompt": "Segmento: Barbearia. Se\u00e7\u00e3o: Hero / abertura. Criar hero de duas \u00e1reas para barbearia: \u00e0 esquerda, oferta clara de cortes, barba e acabamento, informa\u00e7\u00e3o pr\u00e1tica essencial e CTA \u201cAgendar hor\u00e1rio\u201d; \u00e0 direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir v\u00eddeo ou rolar a p\u00e1gina. Movimento: Aplicar feedback de press\u00e3o nos bot\u00f5es (scale .97 em 100ms, retorno em 160ms), somente para intera\u00e7\u00e3o por ponteiro/toque; texto e navega\u00e7\u00e3o surgem sem atraso. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licen\u00e7a, nitidez, resolu\u00e7\u00e3o, recorte e proced\u00eancia. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fict\u00edcio \u00e0 empresa. Nunca substituir m\u00eddia por desenhos SVG/CSS/canvas, formas geom\u00e9tricas ou \u00edcones. Se uma fonte falhar, tentar outra; somente ap\u00f3s esgotar alternativas leg\u00edtimas registrar a lacuna e adaptar a composi\u00e7\u00e3o.",
+        "order": 1,
+        "review_id": "barbearia/v2/hero"
+      },
+      {
+        "id": "services",
+        "type": "services",
+        "title": "Servi\u00e7os",
+        "requirement": "recommended",
+        "display_condition": "Usar quando ajudar a decis\u00e3o; simplificar ou omitir se o briefing n\u00e3o sustentar conte\u00fado \u00fatil.",
+        "purpose": "Organizar a oferta de barbearia por tipos de corte, barba e combos, usando somente categorias confirmadas. Apresentar as op\u00e7\u00f5es pela necessidade do visitante, com descri\u00e7\u00e3o, escopo e pr\u00f3ximo passo por item. Contexto do segmento: cortes, barba e acabamento.",
+        "layout": "need-based-service-list",
+        "content_requirements": [
+          "lista de servi\u00e7os reais",
+          "descri\u00e7\u00f5es e limites do escopo",
+          "canal de consulta/agendamento"
+        ],
+        "composition_prompt": "Organizar a oferta de barbearia por tipos de corte, barba e combos, usando somente categorias confirmadas. Apresentar as op\u00e7\u00f5es pela necessidade do visitante, com descri\u00e7\u00e3o, escopo e pr\u00f3ximo passo por item. Contexto do segmento: cortes, barba e acabamento.",
+        "motion": {
+          "pattern": "instant-disclosure",
+          "purpose": "Tabs/acorde\u00f5es de consulta respondem imediatamente; n\u00e3o aplicar stagger nos itens a cada abertura.",
+          "prompt": "Tabs/acorde\u00f5es de consulta respondem imediatamente; n\u00e3o aplicar stagger nos itens a cada abertura. Feedback de bot\u00e3o em at\u00e9 160ms.",
+          "tools": [
+            "CSS / HTML nativo"
+          ],
+          "parameters": {
+            "duration_ms": 160,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+          "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem informa\u00e7\u00f5es para detalhar categorias: apresentar somente as confirmadas e encaminhar d\u00favidas ao contato.",
+        "implementation_prompt": "Segmento: Barbearia. Se\u00e7\u00e3o: Servi\u00e7os. Organizar a oferta de barbearia por tipos de corte, barba e combos, usando somente categorias confirmadas. Apresentar as op\u00e7\u00f5es pela necessidade do visitante, com descri\u00e7\u00e3o, escopo e pr\u00f3ximo passo por item. Contexto do segmento: cortes, barba e acabamento. Movimento: Tabs/acorde\u00f5es de consulta respondem imediatamente; n\u00e3o aplicar stagger nos itens a cada abertura. Feedback de bot\u00e3o em at\u00e9 160ms. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem informa\u00e7\u00f5es para detalhar categorias: apresentar somente as confirmadas e encaminhar d\u00favidas ao contato.",
+        "order": 2,
+        "review_id": "barbearia/v2/services"
+      },
+      {
+        "id": "pricing",
+        "type": "pricing",
+        "title": "Pre\u00e7os, planos ou pacotes",
+        "requirement": "conditional",
+        "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+        "purpose": "Mostrar os valores publicados de barbearia lado a lado, com inclus\u00f5es compar\u00e1veis e condi\u00e7\u00f5es pr\u00f3ximas do pre\u00e7o. Ordenar por necessidade; n\u00e3o inventar selo de mais vendido ou desconto. No celular, empilhar as op\u00e7\u00f5es para facilitar compara\u00e7\u00e3o.",
+        "layout": "pricing-comparison-grid",
+        "content_requirements": [
+          "valores ou planos publicados e atuais",
+          "itens inclu\u00eddos",
+          "condi\u00e7\u00f5es e periodicidade"
+        ],
+        "composition_prompt": "Mostrar os valores publicados de barbearia lado a lado, com inclus\u00f5es compar\u00e1veis e condi\u00e7\u00f5es pr\u00f3ximas do pre\u00e7o. Ordenar por necessidade; n\u00e3o inventar selo de mais vendido ou desconto. No celular, empilhar as op\u00e7\u00f5es para facilitar compara\u00e7\u00e3o.",
+        "motion": {
+          "pattern": "static-comparison",
+          "purpose": "Manter valores e inclus\u00f5es est\u00e1ticos.",
+          "prompt": "Manter valores e inclus\u00f5es est\u00e1ticos. Se existir op\u00e7\u00e3o real de periodicidade ou quantidade, atualizar os dados imediatamente; feedback curto apenas no bot\u00e3o acionado.",
+          "tools": [
+            "CSS / HTML nativo"
+          ],
+          "parameters": {
+            "duration_ms": 160,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+          "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem pre\u00e7os p\u00fablicos atuais: omitir a se\u00e7\u00e3o de pre\u00e7os e refor\u00e7ar a consulta do servi\u00e7o/produto no contato; n\u00e3o fabricar valores.",
+        "implementation_prompt": "Segmento: Barbearia. Se\u00e7\u00e3o: Pre\u00e7os, planos ou pacotes. Mostrar os valores publicados de barbearia lado a lado, com inclus\u00f5es compar\u00e1veis e condi\u00e7\u00f5es pr\u00f3ximas do pre\u00e7o. Ordenar por necessidade; n\u00e3o inventar selo de mais vendido ou desconto. No celular, empilhar as op\u00e7\u00f5es para facilitar compara\u00e7\u00e3o. Movimento: Manter valores e inclus\u00f5es est\u00e1ticos. Se existir op\u00e7\u00e3o real de periodicidade ou quantidade, atualizar os dados imediatamente; feedback curto apenas no bot\u00e3o acionado. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem pre\u00e7os p\u00fablicos atuais: omitir a se\u00e7\u00e3o de pre\u00e7os e refor\u00e7ar a consulta do servi\u00e7o/produto no contato; n\u00e3o fabricar valores.",
+        "order": 3,
+        "review_id": "barbearia/v2/pricing"
+      },
+      {
+        "id": "process",
+        "type": "process",
+        "title": "Como funciona",
+        "requirement": "recommended",
+        "display_condition": "Usar quando ajudar a decis\u00e3o; simplificar ou omitir se o briefing n\u00e3o sustentar conte\u00fado \u00fatil.",
+        "purpose": "Explicar o caminho real para agendar hor\u00e1rio em barbearia: o que informar, como a empresa responde e o pr\u00f3ximo passo. Ajustar o n\u00famero de etapas ao processo real; n\u00e3o prometer confirma\u00e7\u00e3o, prazo ou execu\u00e7\u00e3o autom\u00e1tica sem integra\u00e7\u00e3o.",
+        "layout": "three-step-direct-process",
+        "content_requirements": [
+          "etapas reais de atendimento",
+          "o que o visitante precisa informar",
+          "pr\u00f3ximo passo confirmado"
+        ],
+        "composition_prompt": "Explicar o caminho real para agendar hor\u00e1rio em barbearia: o que informar, como a empresa responde e o pr\u00f3ximo passo. Ajustar o n\u00famero de etapas ao processo real; n\u00e3o prometer confirma\u00e7\u00e3o, prazo ou execu\u00e7\u00e3o autom\u00e1tica sem integra\u00e7\u00e3o.",
+        "motion": {
+          "pattern": "static-process",
+          "purpose": "Manter etapas e prazos est\u00e1ticos.",
+          "prompt": "Manter etapas e prazos est\u00e1ticos. Bot\u00f5es podem ter feedback de press\u00e3o; n\u00e3o fazer o usu\u00e1rio aguardar uma sequ\u00eancia para acessar contato.",
+          "tools": [
+            "HTML / CSS"
+          ],
+          "parameters": {
+            "duration_ms": 160,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+          "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem processo detalhado: mostrar apenas contato e informa\u00e7\u00f5es necess\u00e1rias, sem fabricar etapas.",
+        "implementation_prompt": "Segmento: Barbearia. Se\u00e7\u00e3o: Como funciona. Explicar o caminho real para agendar hor\u00e1rio em barbearia: o que informar, como a empresa responde e o pr\u00f3ximo passo. Ajustar o n\u00famero de etapas ao processo real; n\u00e3o prometer confirma\u00e7\u00e3o, prazo ou execu\u00e7\u00e3o autom\u00e1tica sem integra\u00e7\u00e3o. Movimento: Manter etapas e prazos est\u00e1ticos. Bot\u00f5es podem ter feedback de press\u00e3o; n\u00e3o fazer o usu\u00e1rio aguardar uma sequ\u00eancia para acessar contato. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem processo detalhado: mostrar apenas contato e informa\u00e7\u00f5es necess\u00e1rias, sem fabricar etapas.",
+        "order": 4,
+        "review_id": "barbearia/v2/process"
+      },
+      {
+        "id": "proof",
+        "type": "proof",
+        "title": "Provas de confian\u00e7a",
+        "requirement": "conditional",
+        "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+        "purpose": "Apresentar somente provas verific\u00e1veis de barbearia: avalia\u00e7\u00f5es com origem, depoimentos atribu\u00eddos ou credenciais reais. N\u00e3o inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirma\u00e7\u00e3o.",
+        "layout": "compact-proof-strip",
+        "content_requirements": [
+          "avalia\u00e7\u00f5es/depoimentos com fonte e autoriza\u00e7\u00e3o quando necess\u00e1ria",
+          "data e origem de n\u00fameros divulgados"
+        ],
+        "composition_prompt": "Apresentar somente provas verific\u00e1veis de barbearia: avalia\u00e7\u00f5es com origem, depoimentos atribu\u00eddos ou credenciais reais. N\u00e3o inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirma\u00e7\u00e3o.",
+        "motion": {
+          "pattern": "static-proof",
+          "purpose": "Manter depoimentos e n\u00fameros parados para leitura; n\u00e3o animar contadores como prova de crescimento.",
+          "prompt": "Manter depoimentos e n\u00fameros parados para leitura; n\u00e3o animar contadores como prova de crescimento.",
+          "tools": [
+            "HTML est\u00e1tico"
+          ],
+          "parameters": {
+            "duration_ms": 240,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+          "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem prova p\u00fablica confirmada: omitir, preservando espa\u00e7o para fatos da oferta; nunca preencher com depoimentos fict\u00edcios.",
+        "implementation_prompt": "Segmento: Barbearia. Se\u00e7\u00e3o: Provas de confian\u00e7a. Apresentar somente provas verific\u00e1veis de barbearia: avalia\u00e7\u00f5es com origem, depoimentos atribu\u00eddos ou credenciais reais. N\u00e3o inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirma\u00e7\u00e3o. Movimento: Manter depoimentos e n\u00fameros parados para leitura; n\u00e3o animar contadores como prova de crescimento. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem prova p\u00fablica confirmada: omitir, preservando espa\u00e7o para fatos da oferta; nunca preencher com depoimentos fict\u00edcios.",
+        "order": 5,
+        "review_id": "barbearia/v2/proof"
+      },
+      {
+        "id": "faq",
+        "type": "faq",
+        "title": "Perguntas frequentes",
+        "requirement": "recommended",
+        "display_condition": "Usar quando ajudar a decis\u00e3o; simplificar ou omitir se o briefing n\u00e3o sustentar conte\u00fado \u00fatil.",
+        "purpose": "Responder d\u00favidas pr\u00e1ticas antes de agendar hor\u00e1rio em barbearia, principalmente sobre tipos de corte, barba e combos. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condi\u00e7\u00f5es essenciais tamb\u00e9m pr\u00f3ximas da oferta.",
+        "layout": "native-accordion",
+        "content_requirements": [
+          "d\u00favidas pertinentes",
+          "respostas confirmadas sobre a opera\u00e7\u00e3o"
+        ],
+        "composition_prompt": "Responder d\u00favidas pr\u00e1ticas antes de agendar hor\u00e1rio em barbearia, principalmente sobre tipos de corte, barba e combos. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condi\u00e7\u00f5es essenciais tamb\u00e9m pr\u00f3ximas da oferta.",
+        "motion": {
+          "pattern": "native-accordion",
+          "purpose": "Usar details/summary acess\u00edveis, com expans\u00e3o imediata e estado claro.",
+          "prompt": "Usar details/summary acess\u00edveis, com expans\u00e3o imediata e estado claro. N\u00e3o animar a a\u00e7\u00e3o de teclado nem aplicar movimento de entrada ao conte\u00fado a cada abertura. Feedback de cor pode ser curto.",
+          "tools": [
+            "CSS / HTML nativo"
+          ],
+          "parameters": {
+            "duration_ms": 160,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+          "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem perguntas relevantes ou respostas confi\u00e1veis: omitir o bloco.",
+        "implementation_prompt": "Segmento: Barbearia. Se\u00e7\u00e3o: Perguntas frequentes. Responder d\u00favidas pr\u00e1ticas antes de agendar hor\u00e1rio em barbearia, principalmente sobre tipos de corte, barba e combos. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condi\u00e7\u00f5es essenciais tamb\u00e9m pr\u00f3ximas da oferta. Movimento: Usar details/summary acess\u00edveis, com expans\u00e3o imediata e estado claro. N\u00e3o animar a a\u00e7\u00e3o de teclado nem aplicar movimento de entrada ao conte\u00fado a cada abertura. Feedback de cor pode ser curto. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem perguntas relevantes ou respostas confi\u00e1veis: omitir o bloco.",
+        "order": 6,
+        "review_id": "barbearia/v2/faq"
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "title": "Contato e pr\u00f3ximo passo",
+        "requirement": "required",
+        "display_condition": "Manter a fun\u00e7\u00e3o da se\u00e7\u00e3o; usar conte\u00fado factual dispon\u00edvel e registrar lacunas.",
+        "purpose": "Encerrar o percurso de barbearia com o CTA \u201cAgendar hor\u00e1rio\u201d, canais reais e informa\u00e7\u00e3o necess\u00e1ria para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formul\u00e1rio que armazene dados ou envio de mensagens exige integra\u00e7\u00e3o pr\u00f3pria; na pr\u00e9via, identificar demonstra\u00e7\u00f5es e n\u00e3o simular sucesso.",
+        "layout": "direct-contact-with-mobile-action",
+        "content_requirements": [
+          "canais comerciais publicados/validados",
+          "endere\u00e7o e hor\u00e1rios quando dispon\u00edveis",
+          "destino da a\u00e7\u00e3o principal"
+        ],
+        "composition_prompt": "Encerrar o percurso de barbearia com o CTA \u201cAgendar hor\u00e1rio\u201d, canais reais e informa\u00e7\u00e3o necess\u00e1ria para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formul\u00e1rio que armazene dados ou envio de mensagens exige integra\u00e7\u00e3o pr\u00f3pria; na pr\u00e9via, identificar demonstra\u00e7\u00f5es e n\u00e3o simular sucesso.",
+        "motion": {
+          "pattern": "button-feedback-and-sticky-action",
+          "purpose": "No celular, permitir a\u00e7\u00e3o de contato fixa apenas se ela n\u00e3o cobrir conte\u00fado, rodap\u00e9 ou teclado; respeitar safe-area.",
+          "prompt": "No celular, permitir a\u00e7\u00e3o de contato fixa apenas se ela n\u00e3o cobrir conte\u00fado, rodap\u00e9 ou teclado; respeitar safe-area. Bot\u00e3o com scale .97 em 100ms e retorno em 160ms; sem pulsa\u00e7\u00e3o infinita.",
+          "tools": [
+            "CSS / HTML nativo"
+          ],
+          "parameters": {
+            "duration_ms": 160,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel.",
+          "reduced_motion": "Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem canal confirmado: registrar pend\u00eancia; n\u00e3o inventar destinat\u00e1rio ou formul\u00e1rio funcional.",
+        "implementation_prompt": "Segmento: Barbearia. Se\u00e7\u00e3o: Contato e pr\u00f3ximo passo. Encerrar o percurso de barbearia com o CTA \u201cAgendar hor\u00e1rio\u201d, canais reais e informa\u00e7\u00e3o necess\u00e1ria para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formul\u00e1rio que armazene dados ou envio de mensagens exige integra\u00e7\u00e3o pr\u00f3pria; na pr\u00e9via, identificar demonstra\u00e7\u00f5es e n\u00e3o simular sucesso. Movimento: No celular, permitir a\u00e7\u00e3o de contato fixa apenas se ela n\u00e3o cobrir conte\u00fado, rodap\u00e9 ou teclado; respeitar safe-area. Bot\u00e3o com scale .97 em 100ms e retorno em 160ms; sem pulsa\u00e7\u00e3o infinita. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espa\u00e7o dispon\u00edvel. Movimento reduzido: Remover deslocamentos; manter conte\u00fado vis\u00edvel e feedback curto de cor/opacidade. Alternativa: Regra de m\u00eddia desta se\u00e7\u00e3o: se houver espa\u00e7o de imagem e o briefing n\u00e3o trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta se\u00e7\u00e3o requer v\u00eddeo e ele n\u00e3o vier no briefing, buscar e baixar v\u00eddeo pertinente em Pexels, Pixabay ou equivalente. Verificar licen\u00e7a, qualidade, recorte e proced\u00eancia; identificar stock como ilustrativo. Nunca substituir fotos ou v\u00eddeos por desenhos SVG/CSS/canvas ou \u00edcones. Tentar outra fonte antes de registrar impossibilidade. Stock n\u00e3o substitui evid\u00eancia de produto espec\u00edfico, equipe, im\u00f3vel ou trabalho real; n\u00e3o inventar fatos. Esta regra n\u00e3o imp\u00f5e imagem ou v\u00eddeo a se\u00e7\u00f5es que n\u00e3o os requerem. Alternativa para os dados espec\u00edficos: Sem canal confirmado: registrar pend\u00eancia; n\u00e3o inventar destinat\u00e1rio ou formul\u00e1rio funcional.",
+        "order": 7,
+        "review_id": "barbearia/v2/contact"
+      }
+    ]
+  },
+  "reason": "Booking-focused content, adapted to supplied Freshcut geometry. Reference controls composition."
+}

@@ -1,0 +1,589 @@
+{
+  "id": "freshcut-barbershop",
+  "library": "catalog/art-directions/freshcut-barbershop.json",
+  "library_sha256": "8107ffedbcb097e62c3fd99f25217cacb850fb6549a8c7293badfb236b2052a3",
+  "selection": "User supplied reference2026-12-11",
+  "snapshot": {
+    "schema_version": 1,
+    "id": "freshcut-barbershop",
+    "name": "Freshcut \u2014 split photographic hero and editorial barbershop",
+    "status": "ready-with-documented-motion-gap",
+    "created_on": "2026-12-11",
+    "references": [
+      {
+        "type": "website",
+        "url": "https://freshcut-barbershop.com/",
+        "canonical_url": "https://freshcut-barbershop.com/",
+        "evidence_path": "catalog/art-directions/references/freshcut-barbershop/engineering/evidence/desktop-hero.png",
+        "sha256": "6b12844692ce1c0e50ec1315b414e8d35292a7883588a56c62e2dfedd166f2c7",
+        "author": "Freshcut website; design author unverified",
+        "method": "Public Playwright DOM/screenshots/runtime settings and recording",
+        "limits": "Exact pointer interpolation unknown; private checkout out of scope"
+      }
+    ],
+    "engineering": "references/freshcut-barbershop/engineering/blueprint.json",
+    "observed_visuals": {
+      "composition": "Sticky header; two halves hero; oversized wordmark; editorial introduction; four products; parallax quote; services and cube; three locations; reviews; contact links; footer",
+      "observed_palette": "Black/white/red, evidence only",
+      "observed_fonts": "Source CSS names in DOM tree, not binding"
+    },
+    "art_direction_prompt": "Reproduce measured containers, composition, crop and responsive hierarchy. Preserve cube/parallax/tilt with documented gaps; obtain palette/fonts from Pro Max. Replace all source media.",
+    "global_rules": [
+      "Blueprint owns structure and motion",
+      "Pro Max owns colors and typography",
+      "Never publish reference assets",
+      "Use real content; document functional/content exceptions"
+    ],
+    "section_rules": {
+      "hero": {
+        "source_id": "2d9ca60",
+        "geometry_source": "references/freshcut-barbershop/engineering/blueprint.json",
+        "rule": "Two half-width columns, full bleed left and inset right, oversized overlapping wordmark. Mobile alternate single image."
+      },
+      "story": {
+        "source_id": "755227f",
+        "geometry_source": "references/freshcut-barbershop/engineering/blueprint.json",
+        "rule": "Offset editorial columns, heading above left image, right prose aligned lower."
+      },
+      "pricing": {
+        "source_id": "57ab0d3",
+        "geometry_source": "references/freshcut-barbershop/engineering/blueprint.json",
+        "rule": "Four equal product cards, square image, category, title, price and cart action; two-column mobile."
+      },
+      "quote": {
+        "source_id": "030ecf5",
+        "geometry_source": "references/freshcut-barbershop/engineering/blueprint.json",
+        "rule": "Full-width background horizontal parallax, centered large quote."
+      },
+      "services": {
+        "source_id": "3660c06",
+        "geometry_source": "references/freshcut-barbershop/engineering/blueprint.json",
+        "rule": "Two columns; left four service rows, right booking and cube carousel."
+      },
+      "team": {
+        "source_id": "0adc2f7",
+        "geometry_source": "references/freshcut-barbershop/engineering/blueprint.json",
+        "rule": "Three equal branch cards with image, address, schedule, phone and booking. Single-column mobile."
+      },
+      "reviews": {
+        "source_id": "7567fc2",
+        "geometry_source": "references/freshcut-barbershop/engineering/blueprint.json",
+        "rule": "Full heading then offset single testimonial slider."
+      },
+      "contact-heading": {
+        "source_id": "0e28934",
+        "geometry_source": "references/freshcut-barbershop/engineering/blueprint.json",
+        "rule": "Centered two-line heading"
+      },
+      "contact-cards": {
+        "source_id": "3fe3db2",
+        "geometry_source": "references/freshcut-barbershop/engineering/blueprint.json",
+        "rule": "Three actionable text tiles; real phone/email/map."
+      },
+      "footer": {
+        "source_id": null,
+        "geometry_source": "references/freshcut-barbershop/engineering/blueprint.json",
+        "rule": "Three columns; factual contact/navigation/hours."
+      }
+    },
+    "default_section_rule": "Use measured subtree, preserve role and document factual exceptions.",
+    "media_requirements": {
+      "spec": "references/freshcut-barbershop/engineering/media-slots.json",
+      "rules": [
+        "Fullbleed left hero and inset right",
+        "Chair image in offset editorial region",
+        "Square product media",
+        "Landscape cards",
+        "All replacement files must differ from source"
+      ]
+    },
+    "motion_evidence": [
+      {
+        "id": "hero-scroll-tilt",
+        "source_id": "8e1252c",
+        "effect": "scroll translateY plus pointer tilt",
+        "mechanism": "Elementor motion effects CSS transforms",
+        "settings": {
+          "_position": "absolute",
+          "motion_fx_motion_fx_scrolling": "yes",
+          "motion_fx_translateY_effect": "yes",
+          "motion_fx_motion_fx_mouse": "yes",
+          "motion_fx_tilt_effect": "yes",
+          "motion_fx_translateY_speed": {
+            "unit": "px",
+            "size": 4,
+            "sizes": []
+          },
+          "motion_fx_translateY_affectedRange": {
+            "unit": "%",
+            "size": "",
+            "sizes": {
+              "start": 0,
+              "end": 100
+            }
+          },
+          "motion_fx_devices": [
+            "desktop",
+            "tablet",
+            "mobile"
+          ],
+          "motion_fx_tilt_speed": {
+            "unit": "px",
+            "size": 4,
+            "sizes": []
+          }
+        },
+        "runtime_curve": "unknown; bounded transform approximation documented",
+        "reduce": "static"
+      },
+      {
+        "id": "quote-parallax",
+        "source_id": "030ecf5",
+        "effect": "horizontal background translation",
+        "settings": {
+          "background_background": "classic",
+          "background_motion_fx_motion_fx_scrolling": "yes",
+          "background_motion_fx_translateX_effect": "yes",
+          "background_motion_fx_translateX_speed": {
+            "unit": "px",
+            "size": 7.4,
+            "sizes": []
+          },
+          "background_motion_fx_translateX_affectedRange": {
+            "unit": "%",
+            "size": "",
+            "sizes": {
+              "start": 0,
+              "end": 100
+            }
+          },
+          "background_motion_fx_devices": [
+            "desktop",
+            "tablet",
+            "mobile"
+          ]
+        },
+        "reduce": "static"
+      },
+      {
+        "id": "service-cube",
+        "source_id": "08dad09",
+        "effect": "cube",
+        "mechanism": "Swiper confirmed from element settings/runtime script",
+        "autoplay_ms": 2000,
+        "duration_ms": 500,
+        "loop": true,
+        "arrows": true,
+        "reduce": "manual non-animated slides"
+      },
+      {
+        "id": "testimonials",
+        "source_id": "a8a34e8",
+        "effect": "slide",
+        "autoplay_ms": 5000,
+        "duration_ms": 500,
+        "loop": true,
+        "adaptation": "One verified current testimonial: retain viewport, omit autoplay and fabricated testimonials."
+      },
+      {
+        "id": "header",
+        "effect": "sticky top",
+        "offset": 0,
+        "all_viewports": true
+      }
+    ],
+    "review_criteria": [
+      "Compare each viewport/section",
+      "Preserve core movement and mark approximations",
+      "Inspect every crop",
+      "No fabricated products/reviews/locations",
+      "Reduced motion and keyboard access"
+    ]
+  },
+  "adaptations": [
+    {
+      "id": "hero",
+      "order": 0,
+      "source_id": "2d9ca60",
+      "component": "Hero",
+      "rules": "Two half-width columns, full bleed left and inset right, oversized overlapping wordmark. Mobile alternate single image.",
+      "roots": {
+        "desktop": [
+          "desktop-n162"
+        ],
+        "tablet": [
+          "tablet-n162"
+        ],
+        "mobile": [
+          "mobile-n162"
+        ]
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 7.09375,
+          "width": 1440,
+          "height": 1000
+        },
+        "tablet": {
+          "x": 0,
+          "y": 0,
+          "width": 900,
+          "height": 1000
+        },
+        "mobile": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "coverage": "verified public DOM and screenshot; footer mapping factual adaptation"
+    },
+    {
+      "id": "story",
+      "order": 1,
+      "source_id": "755227f",
+      "component": "Story",
+      "rules": "Offset editorial columns, heading above left image, right prose aligned lower.",
+      "roots": {
+        "desktop": [
+          "desktop-n200"
+        ],
+        "tablet": [
+          "tablet-n200"
+        ],
+        "mobile": [
+          "mobile-n200"
+        ]
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 1107.09375,
+          "width": 1440,
+          "height": 833.21875
+        },
+        "tablet": {
+          "x": 0,
+          "y": 1100,
+          "width": 900,
+          "height": 795
+        },
+        "mobile": {
+          "x": 0,
+          "y": 899.59375,
+          "width": 390,
+          "height": 927.734375
+        }
+      },
+      "coverage": "verified public DOM and screenshot; footer mapping factual adaptation"
+    },
+    {
+      "id": "pricing",
+      "order": 2,
+      "source_id": "57ab0d3",
+      "component": "Pricing",
+      "rules": "Four equal cards; 2x2 mobile. Products become verified services; no cart.",
+      "roots": {
+        "desktop": [
+          "desktop-n242"
+        ],
+        "tablet": [
+          "tablet-n242"
+        ],
+        "mobile": [
+          "mobile-n242"
+        ]
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 1940.3125,
+          "width": 1440,
+          "height": 955.390625
+        },
+        "tablet": {
+          "x": 0,
+          "y": 1895,
+          "width": 900,
+          "height": 968.375
+        },
+        "mobile": {
+          "x": 0,
+          "y": 1887.328125,
+          "width": 390,
+          "height": 1075.875
+        }
+      },
+      "coverage": "verified public DOM and screenshot; footer mapping factual adaptation"
+    },
+    {
+      "id": "quote",
+      "order": 3,
+      "source_id": "030ecf5",
+      "component": "Quote",
+      "rules": "Full-width background horizontal parallax, centered large quote.",
+      "roots": {
+        "desktop": [
+          "desktop-n339"
+        ],
+        "tablet": [
+          "tablet-n339"
+        ],
+        "mobile": [
+          "mobile-n339"
+        ]
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 2995.703125,
+          "width": 1440,
+          "height": 519
+        },
+        "tablet": {
+          "x": 0,
+          "y": 2963.375,
+          "width": 900,
+          "height": 336.609375
+        },
+        "mobile": {
+          "x": 0,
+          "y": 3063.203125,
+          "width": 390,
+          "height": 269.5625
+        }
+      },
+      "coverage": "verified public DOM and screenshot; footer mapping factual adaptation"
+    },
+    {
+      "id": "services",
+      "order": 4,
+      "source_id": "3660c06",
+      "component": "Services",
+      "rules": "Two columns; left four service rows, right booking and cube carousel.",
+      "roots": {
+        "desktop": [
+          "desktop-n360"
+        ],
+        "tablet": [
+          "tablet-n360"
+        ],
+        "mobile": [
+          "mobile-n360"
+        ]
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 3514.703125,
+          "width": 1440,
+          "height": 815.03125
+        },
+        "tablet": {
+          "x": 0,
+          "y": 3299.984375,
+          "width": 900,
+          "height": 813
+        },
+        "mobile": {
+          "x": 0,
+          "y": 3332.765625,
+          "width": 390,
+          "height": 1561.015625
+        }
+      },
+      "coverage": "verified public DOM and screenshot; footer mapping factual adaptation"
+    },
+    {
+      "id": "team",
+      "order": 5,
+      "source_id": "0adc2f7",
+      "component": "Team",
+      "rules": "Three equal image cards. Branches become two true barbers and one true location.",
+      "roots": {
+        "desktop": [
+          "desktop-n485"
+        ],
+        "tablet": [
+          "tablet-n485"
+        ],
+        "mobile": [
+          "mobile-n485"
+        ]
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 4329.734375,
+          "width": 1440,
+          "height": 1036.3125
+        },
+        "tablet": {
+          "x": 0,
+          "y": 4112.984375,
+          "width": 900,
+          "height": 879.921875
+        },
+        "mobile": {
+          "x": 0,
+          "y": 4893.78125,
+          "width": 390,
+          "height": 1861.921875
+        }
+      },
+      "coverage": "verified public DOM and screenshot; footer mapping factual adaptation"
+    },
+    {
+      "id": "reviews",
+      "order": 6,
+      "source_id": "7567fc2",
+      "component": "Reviews",
+      "rules": "Full heading then offset single testimonial slider.",
+      "roots": {
+        "desktop": [
+          "desktop-n553"
+        ],
+        "tablet": [
+          "tablet-n553"
+        ],
+        "mobile": [
+          "mobile-n553"
+        ]
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 5366.046875,
+          "width": 1440,
+          "height": 662.40625
+        },
+        "tablet": {
+          "x": 0,
+          "y": 4992.90625,
+          "width": 900,
+          "height": 622.6875
+        },
+        "mobile": {
+          "x": 0,
+          "y": 6755.703125,
+          "width": 390,
+          "height": 783.796875
+        }
+      },
+      "coverage": "verified public DOM and screenshot; footer mapping factual adaptation"
+    },
+    {
+      "id": "contact-heading",
+      "order": 7,
+      "source_id": "0e28934",
+      "component": "Contact",
+      "rules": "Centered two-line heading",
+      "roots": {
+        "desktop": [
+          "desktop-n627"
+        ],
+        "tablet": [
+          "tablet-n627"
+        ],
+        "mobile": [
+          "mobile-n627"
+        ]
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 6028.453125,
+          "width": 1440,
+          "height": 251.40625
+        },
+        "tablet": {
+          "x": 0,
+          "y": 5615.59375,
+          "width": 900,
+          "height": 131.6875
+        },
+        "mobile": {
+          "x": 0,
+          "y": 7539.5,
+          "width": 390,
+          "height": 122.703125
+        }
+      },
+      "coverage": "verified public DOM and screenshot; footer mapping factual adaptation"
+    },
+    {
+      "id": "contact-cards",
+      "order": 8,
+      "source_id": "3fe3db2",
+      "component": "Contact",
+      "rules": "Three actionable text tiles; real phone/email/map.",
+      "roots": {
+        "desktop": [
+          "desktop-n644"
+        ],
+        "tablet": [
+          "tablet-n644"
+        ],
+        "mobile": [
+          "mobile-n644"
+        ]
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 6279.859375,
+          "width": 1440,
+          "height": 383.296875
+        },
+        "tablet": {
+          "x": 0,
+          "y": 5747.28125,
+          "width": 900,
+          "height": 183.5
+        },
+        "mobile": {
+          "x": 0,
+          "y": 7662.203125,
+          "width": 390,
+          "height": 350.5
+        }
+      },
+      "coverage": "verified public DOM and screenshot; footer mapping factual adaptation"
+    },
+    {
+      "id": "footer",
+      "order": 9,
+      "source_id": null,
+      "component": "Footer",
+      "rules": "Three columns; factual contact/navigation/hours.",
+      "roots": {
+        "desktop": [],
+        "tablet": [],
+        "mobile": []
+      },
+      "geometry": {
+        "desktop": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 7038.84375
+        },
+        "tablet": {
+          "x": 0,
+          "y": 0,
+          "width": 900,
+          "height": 6589.0625
+        },
+        "mobile": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 8912.296875
+        }
+      },
+      "coverage": "verified public DOM and screenshot; footer mapping factual adaptation"
+    }
+  ]
+}

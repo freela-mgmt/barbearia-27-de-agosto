@@ -1,0 +1,331 @@
+{
+  "meta": {
+    "title": "27 de Agosto — Barbearia em Braga",
+    "description": "Corte, barba e cuidado masculino em São Vicente, Braga. Conheça os serviços, consulte os preços e marque na Barbearia27deAgosto."
+  },
+  "brand": {
+    "name": "Barbearia 27 de Agosto",
+    "short": "27 de Agosto",
+    "phone": "+351910179842",
+    "email": "barberia27ag@outlook.com",
+    "booking": "https://sites.appbarber.com.br/barbearia27deag-y88g",
+    "maps": "https://www.google.com/maps?cid=10540818458543667961",
+    "address": "Rua Adelino Arantes, 10",
+    "postcode": "4700-357 Braga",
+    "instagram": "https://www.instagram.com/barbearia27deagosto/",
+    "facebook": "https://www.facebook.com/geldocorte"
+  },
+  "nav": [
+    {
+      "label": "A barbearia",
+      "href": "#historia"
+    },
+    {
+      "label": "Serviços",
+      "href": "#precos"
+    },
+    {
+      "label": "Equipa",
+      "href": "#equipa"
+    },
+    {
+      "label": "Contactos",
+      "href": "#contactos"
+    }
+  ],
+  "hero": {
+    "title": "27 de Agosto",
+    "description": "Barbearia • Braga",
+    "image": "/media/beard.webp",
+    "rightImage": "/media/cut.webp",
+    "wordmark": "27 DE\nAGOSTO"
+  },
+  "story": {
+    "title": "A NOSSA\nHISTÓRIA\nEM BRAGA.",
+    "subtitle": "EM BRAGA, DESDE 2024",
+    "paragraphs": [
+      "A 27 de Agosto abriu em março de 2024, pelas mãos de Geovani Silva. O nome é uma homenagem ao seu pai.",
+      "Barbeiro desde 2001, Geovani traz à cadeira uma experiência que se constrói corte após corte. Ao seu lado está Guilherme Alberto, barbeiro desde 2021.",
+      "Na Rua Adelino Arantes, em São Vicente, encontra corte de cabelo, barba, cuidados faciais e serviços de química capilar. Escolha o seu cuidado e marque a próxima visita."
+    ],
+    "image": "/media/chair.webp"
+  },
+  "services": [
+    {
+      "id": "cut",
+      "title": "Corte",
+      "price": "16",
+      "description": "45 min",
+      "category": "Cabelo",
+      "image": "/media/cut.webp"
+    },
+    {
+      "id": "beard",
+      "title": "Barba designer",
+      "price": "10",
+      "description": "30 min",
+      "category": "Barba",
+      "image": "/media/beard.webp"
+    },
+    {
+      "id": "combo",
+      "title": "Corte e barba",
+      "price": "22",
+      "description": "60 min",
+      "category": "Cabelo + barba",
+      "image": "/media/chair.webp"
+    },
+    {
+      "id": "complete",
+      "title": "Corte, barba e sobrancelhas",
+      "price": "24",
+      "description": "60 min",
+      "category": "Cuidado completo",
+      "image": "/media/cut.webp"
+    }
+  ],
+  "allServices": [
+    {
+      "title": "Alisamento",
+      "price": "15",
+      "description": "30 min"
+    },
+    {
+      "title": "Barba designer",
+      "price": "10",
+      "description": "30 min"
+    },
+    {
+      "title": "Black mask",
+      "price": "8",
+      "description": "15 min"
+    },
+    {
+      "title": "Coloração capilar",
+      "price": "10",
+      "description": "30 min"
+    },
+    {
+      "title": "Contorno",
+      "price": "5",
+      "description": "15 min"
+    },
+    {
+      "title": "Corte",
+      "price": "16",
+      "description": "45 min"
+    },
+    {
+      "title": "Corte, barba e esfoliação",
+      "price": "28",
+      "description": "60 min"
+    },
+    {
+      "title": "Corte, barba e sobrancelhas",
+      "price": "24",
+      "description": "60 min"
+    },
+    {
+      "title": "Corte e barba",
+      "price": "22",
+      "description": "60 min"
+    },
+    {
+      "title": "Corte e coloração",
+      "price": "23",
+      "description": "60 min"
+    },
+    {
+      "title": "Corte e sobrancelhas",
+      "price": "18",
+      "description": "45 min"
+    },
+    {
+      "title": "Corte simples (1 pente)",
+      "price": "10",
+      "description": "15 min"
+    },
+    {
+      "title": "Depilação auricular",
+      "price": "3",
+      "description": "15 min"
+    },
+    {
+      "title": "Depilação nasal",
+      "price": "3",
+      "description": "15 min"
+    },
+    {
+      "title": "Desfazer barba — máquina ou lâmina",
+      "price": "5",
+      "description": "15 min"
+    },
+    {
+      "title": "Esfoliação",
+      "price": "8",
+      "description": "15 min"
+    },
+    {
+      "title": "Limpeza de pele — esfoliação e black mask",
+      "price": "15",
+      "description": "30 min"
+    },
+    {
+      "title": "Madeixas na touca",
+      "price": "35",
+      "description": "60 min"
+    },
+    {
+      "title": "Revitalização capilar — hidratação profunda",
+      "price": "10",
+      "description": "15 min"
+    },
+    {
+      "title": "Selagem com prancha — progressiva",
+      "price": "35",
+      "description": "60 min"
+    },
+    {
+      "title": "Sobrancelhas",
+      "price": "5",
+      "description": "15 min"
+    }
+  ],
+  "care": {
+    "title": "SERVIÇOS",
+    "subtitle": "ATENÇÃO AO DETALHE",
+    "items": [
+      {
+        "title": "CABELO",
+        "description": "Corte, contorno e combinações com barba ou sobrancelhas.",
+        "symbol": "01"
+      },
+      {
+        "title": "BARBA",
+        "description": "Barba designer e cuidados com máquina ou lâmina.",
+        "symbol": "02"
+      },
+      {
+        "title": "FACIAL",
+        "description": "Esfoliação, black mask e limpeza de pele.",
+        "symbol": "03"
+      },
+      {
+        "title": "QUÍMICA",
+        "description": "Coloração, alisamento, madeixas e hidratação capilar.",
+        "symbol": "04"
+      }
+    ],
+    "slides": [
+      {
+        "image": "/media/cut.webp",
+        "alt": "Detalhe ilustrativo de um corte de cabelo"
+      },
+      {
+        "image": "/media/beard.webp",
+        "alt": "Cuidado ilustrativo de barba com tesoura"
+      },
+      {
+        "image": "/media/chair.webp",
+        "alt": "Cadeira clássica de barbearia — imagem ilustrativa"
+      }
+    ]
+  },
+  "team": {
+    "title": "A SUA PRÓXIMA VISITA",
+    "subtitle": "PESSOAS, EXPERIÊNCIA E UM LUGAR EM BRAGA",
+    "items": [
+      {
+        "name": "Geovani Silva",
+        "role": "Proprietário • barbeiro desde 2001",
+        "description": "Fundador da 27 de Agosto. Na marcação, pode escolher atendimento com Geovani.",
+        "image": "/media/cut.webp",
+        "cta": "Marcar com a equipa",
+        "href": "https://sites.appbarber.com.br/barbearia27deag-y88g"
+      },
+      {
+        "name": "Guilherme Alberto",
+        "role": "Barbeiro desde 2021",
+        "description": "Conheça a disponibilidade dos profissionais na plataforma de agendamento.",
+        "image": "/media/beard.webp",
+        "cta": "Consultar disponibilidade",
+        "href": "https://sites.appbarber.com.br/barbearia27deag-y88g"
+      },
+      {
+        "name": "São Vicente, Braga",
+        "role": "Rua Adelino Arantes, 10",
+        "description": "Seg–sex:10h–20h • sáb:9h–20h. Domingo encerrado. Horário publicado no agendamento.",
+        "image": "/media/chair.webp",
+        "cta": "Como chegar",
+        "href": "https://www.google.com/maps?cid=10540818458543667961"
+      }
+    ]
+  },
+  "review": {
+    "title": "DE BOA\nIMAGEM.",
+    "subtitle": "O CUIDADO TAMBÉM SE SENTE",
+    "quote": "Local de fácil acesso, com atendimento excepcional e barbeiros altamente competentes.",
+    "attribution": "Depoimento publicado no site oficial",
+    "source": "https://barbearia27deagosto.pt/"
+  },
+  "contact": {
+    "title": "ATÉ À PRÓXIMA\nCADEIRA.",
+    "subtitle": "FALE COM A 27 DE AGOSTO",
+    "tiles": [
+      {
+        "title": "TELEFONE",
+        "label": "+351 910 179 842",
+        "href": "tel:+351910179842"
+      },
+      {
+        "title": "EMAIL",
+        "label": "barberia27ag@outlook.com",
+        "href": "mailto:barberia27ag@outlook.com"
+      },
+      {
+        "title": "ENCONTRE-NOS",
+        "label": "São Vicente, Braga",
+        "href": "https://www.google.com/maps?cid=10540818458543667961"
+      }
+    ]
+  },
+  "ui": {
+    "book": "MARCAR AGORA",
+    "menu": "Abrir navegação",
+    "close": "Fechar navegação",
+    "skip": "Saltar para o conteúdo",
+    "pricingTitle": "O SEU CUIDADO",
+    "pricingSubtitle": "PREÇOS CLAROS. TEMPO PARA SI.",
+    "currency": "€",
+    "allPrices": "Todos os serviços",
+    "serviceIntro": "Preços e durações publicados na plataforma de agendamento. Consulte a disponibilidade e escolha o profissional ao marcar.",
+    "priceDate": "Consultado em 11 de dezembro de 2026.",
+    "priceNote": "Valores sujeitos a atualização na plataforma de agendamento.",
+    "quote": "MAIS DO QUE CORTES,\nCUIDAMOS DA TUA IMAGEM.",
+    "back": "Voltar ao início",
+    "previous": "Imagem anterior",
+    "next": "Imagem seguinte",
+    "pause": "Pausar apresentação",
+    "play": "Retomar apresentação",
+    "illustrative": "Fotografia ilustrativa",
+    "teamImageNote": "Imagens de ambiente ilustrativas; os nomes e percursos são da equipa real.",
+    "preview": "Proposta de site • prévia independente",
+    "privacy": "Privacidade e créditos",
+    "policyHeading": "Privacidade e créditos",
+    "policyBody": "Esta prévia independente apresenta uma proposta visual para a Barbearia 27 de Agosto. Não recolhe formulários nem processa pagamentos. As marcações abrem a plataforma externa AppBarber. Os contactos são os publicados pela empresa. Fotografias ilustrativas de banco Unsplash, sob a licença Unsplash; não representam necessariamente o estabelecimento, a equipa ou trabalhos realizados. O identificador da marca tem origem no site oficial. Os retratos e restantes fotografias da empresa ficam fora desta prévia enquanto os direitos de reprodução não forem confirmados.",
+    "hoursTitle": "HORÁRIO",
+    "hoursWeek": "Segunda a sexta • 10h–20h",
+    "hoursSaturday": "Sábado • 9h–20h",
+    "hoursSunday": "Domingo • encerrado",
+    "hoursSource": "Horário do agendamento. Confirme ao marcar.",
+    "follow": "ACOMPANHE-NOS",
+    "locationTitle": "EM BRAGA",
+    "copyright": "27 de Agosto • proposta de site 2026",
+    "call": "Ligar à barbearia",
+    "since": "DESDE 2024",
+    "phoneLabel": "+351 910 179 842",
+    "instagramLabel": "Instagram",
+    "facebookLabel": "Facebook"
+  },
+  "faq": []
+}

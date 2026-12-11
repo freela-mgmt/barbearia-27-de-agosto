@@ -1,0 +1,3 @@
+import {getContent,basePath,siteUrl} from '../lib/content';
+import {AgostoSite} from '../components/agosto-site';
+export default function Page(){const c=getContent();const schema={'@context':'https://schema.org','@type':'BarberShop',name:c.brand.name,url:`${siteUrl}${basePath}/`,telephone:c.brand.phone,email:c.brand.email,address:{'@type':'PostalAddress',streetAddress:c.brand.address,addressLocality:'Braga',postalCode:'4700-357',addressCountry:'PT'},sameAs:[c.brand.instagram,c.brand.facebook]};return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/><AgostoSite c={c} basePath={basePath}/></>;}

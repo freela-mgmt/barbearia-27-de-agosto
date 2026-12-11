@@ -1,0 +1,15 @@
+{
+  "basePath": "/barbearia-27-de-agosto",
+  "siteUrl": "https://freela-mgmt.github.io",
+  "infra": {
+    "config": {
+      "provider": "json"
+    },
+    "cms": {
+      "provider": "json",
+      "json": {
+        "locale": "pt-PT"
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "27 de Agosto \u2014 preview documentation",
+  "description": "T0 static Next.js proposal. Freshcut reference geometry, UI/UX Pro Max palette and Inter typography.",
+  "sections": [
+    {
+      "title": "Scope and booking",
+      "text": "Official business website and AppBarber public booking researched on2026-12-11. All bookings open https://sites.appbarber.com.br/barbearia27deag-y88g. No data is collected here, no checkout and no Firebase."
+    },
+    {
+      "title": "Architecture and shift keys",
+      "text": "CMS/config ports, JSON adapters, ContentFactory with ConfigManager and Zod. infra.cms.provider=json; infra.config.provider=json or env. CMS locale pt-PT, docs en-US. Tailwind theme and design-system separated."
+    },
+    {
+      "title": "Verified content",
+      "text": "Twenty-one unique service prices and durations from AppBarber, provider duplicates consolidated. Geovani Silva and Guilherme Alberto from official site. Booking weekday10am differs from website9am; booking hours selected, source labeled. Platform BR suffix and masked phone excluded as inconsistent."
+    },
+    {
+      "title": "Media coverage and rights",
+      "text": "Instagram profile and locale retry both redirected to login:0photos/0videos collected from Instagram. Ten official raster assets downloaded locally, independent photographic licenses unresolved and marked TBD-license; these photographs are not published. Three licensed Unsplash illustrative photos replace photographic slots with visible illustration labels. Raster brand identifier comes from official site. Reference media never published. WhatsApp public catalogue entry found, Web contents blocked; no import claimed."
+    },
+    {
+      "title": "Reference and motion",
+      "text": "Freshcut split hero, editorial columns, four-card shop adapted to verified services, quote parallax, service cube2000ms autoplay/500ms transition, three cards adapted to two barbers and location, single sourced testimonial, contact tiles and footer. Exact pointer inertia unknown; bounded tilt documented as approximation. Reduced motion uses manual static gallery. Pause, focus and offscreen stop automatic presentation."
+    },
+    {
+      "title": "Checks and limitations",
+      "text": "Required build/export, direct responsive browser/media/motion review and Lighthouse before/after. Tests, lint, Storybook and coverage disabled. Preview noindex and independent proposal notice. Source is public on freela-mgmt; research and private recipient never included."
+    }
+  ]
+}
